@@ -1,12 +1,12 @@
-# 📈 Financial Correlation & Risk Dashboard
+# Financial Correlation & Risk Dashboard
 
 An interactive dashboard built with **Streamlit** and **Jupyter Notebook** to analyze cross-asset correlations, assess risk, and optimize portfolios using historical market data.
 
 ---
 
-## 🚀 Features
+## Features
 
-### ✅ Core Capabilities
+### Core Capabilities
 
 - **Dynamic Ticker Input** – Instantly add or remove any Yahoo Finance-compatible ticker for live analysis
 - **Flexible Date Range Control** – Analyze as far back as 2010 or narrow to recent periods
@@ -24,7 +24,7 @@ An interactive dashboard built with **Streamlit** and **Jupyter Notebook** to an
 
 ---
 
-## 🧠 Use Cases
+## Use Cases
 
 - Construct and analyze diversified, low-correlation investment portfolios
 - Identify highly correlated assets to reduce redundancy and improve risk-adjusted returns
@@ -38,7 +38,7 @@ An interactive dashboard built with **Streamlit** and **Jupyter Notebook** to an
 
 ---
 
-## 📦 Installation
+## Installation
 
 Install required dependencies:
 
@@ -54,9 +54,9 @@ pip install cvxopt
 
 ---
 
-## ▶️ Running the App
+## Running the App
 
-### 🖥 Streamlit Web App
+### Streamlit Web App
 
 ```bash
 streamlit run app.py
@@ -66,7 +66,7 @@ Then visit `http://localhost:8501`
 
 ---
 
-### 📓 Jupyter Notebook
+### Jupyter Notebook
 
 Open:
 
@@ -78,14 +78,14 @@ And manually adjust variables for analysis.
 
 ---
 
-## ⚠️ Notes
+## Notes
 
 - **Partial Data Notice**: Stocks with data outside the selected window (e.g. IPOs) will be flagged with a reason and available date range.
 - **Minimum Data Threshold**: If fewer than 30 return points, a warning is shown.
 
 ---
 
-## 💡 Example Stocks
+## Example Stocks
 
 Default:
 - `ANET` – Arista Networks
@@ -95,7 +95,3 @@ Default:
 Feel free to input your own!
 
 ---
-
-## 📜 License
-
-MIT License
